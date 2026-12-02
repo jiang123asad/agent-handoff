@@ -1,0 +1,7 @@
+handoff-demo/
+cugb_*.pdf
+cugb_*.txt
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,7 @@
+mass_kg:
+bbox_mm:
+holes:
+interference_count:
+rebuild_errors:
+units:
+material:

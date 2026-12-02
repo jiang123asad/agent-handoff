@@ -1,0 +1,9 @@
+你是执行方。先读 _handoff/task.md 和 _handoff/acceptance.md。
+
+第一阶段：只写 _handoff/plan.md（做法、关键假设、最可能失败的 3 个点、怎么验证、产物），
+然后把 _handoff/state.md 改为 stage: plan-review、owner: reviewer，停下等方案闸结果。
+开工前读 review/plan-r*.md，只有结论 PASS 才执行；FAIL 或没有就停下。
+方案闸 PASS 后，再按 plan.md 执行。
+只写 result/ 和 _handoff/manifest.md，不要修改 acceptance.md。
+manifest 只写事实：产物路径、复现命令、自检项、已知风险。不要写自我评价。
+完成后把 _handoff/state.md 改为 stage: review、owner: reviewer。
