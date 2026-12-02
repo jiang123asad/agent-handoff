@@ -76,4 +76,4 @@ agent-handoff/
 
 ## License
 
-TBD.
+未指定；默认保留所有权利。如需 MIT，请告知。
